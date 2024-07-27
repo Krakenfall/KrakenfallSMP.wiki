@@ -18,3 +18,6 @@ https://github.com/Flemmli97/Flan/wiki
 
 # Use the Mods
 TODO: List the mods and link to their wikis/getting started pages.
+
+## Waystones
+https://mods.twelveiterations.com/mc/waystones/
